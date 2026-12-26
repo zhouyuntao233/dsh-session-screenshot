@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session screenshot",
+    "description": "Adds Create conversation screenshot to the More actions menu in every session header. It loads the full history and turns the conversation into one long PNG. Copy the image, download it, or open the system share sheet when the browser supports file sharing."
+  }
+}

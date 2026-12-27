@@ -34,10 +34,11 @@ supports file sharing) system-share actions.
 - It is then available in every Session of that DSH profile. The bundled
   `client.js` is already built, so no npm or build step is needed.
 
-Compatibility is declared in `engines.dsh`. The current package supports DSH
-versions matching `^0.3.0-rc.5 || ^0.4.0-rc.1`. It is a local/private package
-and is not published to an npm registry. The compatibility declaration was
-last tested against DSH 0.4.0-rc.1.
+This package intentionally has no `engines.dsh` declaration and no DSH peer
+dependency, so DSH does not reject it when DSH is upgraded. The client surfaces
+it uses were last verified against DSH 0.3.0-rc.5 and 0.4.0-rc.1. A future DSH
+release may still change those surfaces; if that happens, update the plugin.
+It is a local/private package and is not published to an npm registry.
 
 ## What the image contains / 截图内容
 

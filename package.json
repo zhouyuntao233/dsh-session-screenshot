@@ -1,6 +1,6 @@
 {
   "name": "@local/session-screenshot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Adds a full-conversation PNG screenshot action to every session header's More actions menu.",
   "license": "MIT",
@@ -34,7 +34,7 @@
     "test": "node --test tests/*.test.mjs"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.3.0-rc.5 || ^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

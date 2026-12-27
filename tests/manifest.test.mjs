@@ -16,7 +16,7 @@ test('the bundle points at its host and browser entry points', () => {
   assert.equal(pkg.exports['.'], './index.js')
   assert.equal(pkg.exports['./client'], './client.js')
   assert.equal(pkg.exports['./icon'], './icon.svg')
-  assert.equal(pkg.engines.dsh, '^0.3.0-rc.5')
+  assert.equal(pkg.engines.dsh, '^0.3.0-rc.5 || ^0.4.0-rc.1')
   assert.match(read('cordis.patch.yml'), new RegExp(pkg.name.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')))
   for (const file of ['index.js', 'client.js', 'icon.svg', 'locale/en.json', 'locale/zh.json', 'README.md']) {
     assert.equal(existsSync(path.join(root, file)), true, `${file} should exist`)

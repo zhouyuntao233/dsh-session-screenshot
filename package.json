@@ -25,6 +25,7 @@
     "THIRD_PARTY_NOTICES.md",
     "icon.svg",
     "locale/*.json",
+    "docs",
     "src",
     "scripts",
     "tests"
